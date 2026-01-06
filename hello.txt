@@ -3,3 +3,7 @@ My updated version, started learning.
 This line is for feature branch
 
 This is to test the conflict status - updated in Main
+
+This line is for feature branch
+
+This is to test the conflict status - updated in Main, updated in feature-logging
