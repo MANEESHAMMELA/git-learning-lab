@@ -1,2 +1,2 @@
 Hello Git
-My First Version
+My updated version, started learning. 
